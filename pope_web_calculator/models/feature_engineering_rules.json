@@ -1,0 +1,53 @@
+{
+  "ordinal_cols": [],
+  "binary_cols": [
+    "valve_replacement",
+    "aortic_surgery",
+    "intraoperative_allogeneic_transfusion",
+    "median_sternotomy",
+    "second_aortic_cross_clamp"
+  ],
+  "continuous_cols": [
+    "GFR",
+    "PAR",
+    "aortic_root_diameter_echo_mm",
+    "tyg_bmi",
+    "left_atrial_diameter"
+  ],
+  "ordinal_levels": {},
+  "binary_maps": {
+    "valve_replacement": {
+      "0": 0,
+      "1": 1
+    },
+    "aortic_surgery": {
+      "0": 0,
+      "1": 1
+    },
+    "intraoperative_allogeneic_transfusion": {
+      "0": 0,
+      "1": 1
+    },
+    "median_sternotomy": {
+      "0": 0,
+      "1": 1
+    },
+    "second_aortic_cross_clamp": {
+      "0": 0,
+      "1": 1
+    }
+  },
+  "drop_first_dummy": true,
+  "final_encoded_columns": [
+    "GFR",
+    "PAR",
+    "aortic_root_diameter_echo_mm",
+    "tyg_bmi",
+    "left_atrial_diameter",
+    "valve_replacement",
+    "aortic_surgery",
+    "intraoperative_allogeneic_transfusion",
+    "median_sternotomy",
+    "second_aortic_cross_clamp"
+  ]
+}

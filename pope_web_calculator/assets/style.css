@@ -1,0 +1,290 @@
+:root {
+    --ink: #182033;
+    --muted: #667085;
+    --line: #d7dee8;
+    --paper: #fbfaf7;
+    --panel: #ffffff;
+    --indigo: #4f46e5;
+    --teal: #0f9f6e;
+    --amber: #d97706;
+    --red: #b42318;
+}
+
+html, body, [data-testid="stAppViewContainer"] {
+    background:
+        linear-gradient(135deg, #f7f3ea 0%, #eef3f8 52%, #f7efe8 100%);
+    color: var(--ink);
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+}
+
+[data-testid="stHeader"],
+[data-testid="stToolbar"] {
+    background: transparent;
+}
+
+.block-container {
+    max-width: 1120px;
+    padding-top: 0.25rem;
+    padding-left: 0.35rem;
+    padding-right: 0.35rem;
+    padding-bottom: 2.4rem;
+}
+
+.topbar {
+    display: block;
+    padding: 28px 30px 24px 30px;
+    margin-bottom: 0;
+    border: 1px solid rgba(24, 32, 51, 0.14);
+    border-left: 6px solid #4f46e5;
+    border-radius: 0;
+    background: #182033;
+    box-shadow: 0 18px 45px rgba(24, 32, 51, 0.18);
+}
+
+div[data-testid="stElementContainer"]:has(.topbar) {
+    margin-bottom: -0.55rem;
+}
+
+.brand-tag,
+.panel-kicker {
+    color: #7a8598;
+    font-size: 0.74rem;
+    font-weight: 800;
+    letter-spacing: 0.14rem;
+    text-transform: uppercase;
+}
+
+.brand-block h1 {
+    margin: 14px 0 16px 0;
+    color: #ffffff;
+    font-size: 2.28rem;
+    line-height: 1.03;
+    font-weight: 850;
+    letter-spacing: 0;
+}
+
+.brand-block p {
+    max-width: 760px;
+    margin: 0;
+    color: #dce5f3;
+    font-size: 1.02rem;
+    line-height: 1.55;
+}
+
+div[data-testid="stVerticalBlockBorderWrapper"] {
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: rgba(255,255,255,0.86);
+    box-shadow: 0 14px 34px rgba(30, 41, 59, 0.09);
+    box-sizing: border-box;
+}
+
+div[data-testid="stVerticalBlockBorderWrapper"] > div {
+    padding: 14px 16px;
+}
+
+.layout-marker {
+    height: 0;
+    overflow: hidden;
+}
+
+h3, h4 {
+    letter-spacing: 0;
+}
+
+h4 {
+    font-size: 1.38rem !important;
+    line-height: 1.14 !important;
+    margin: 0.42rem 0 0.82rem 0 !important;
+    font-weight: 850 !important;
+}
+
+.stNumberInput label,
+.stSelectbox label {
+    color: #475569 !important;
+    font-size: 0.78rem !important;
+    font-weight: 650 !important;
+    line-height: 1.2 !important;
+}
+
+.stNumberInput input,
+.stSelectbox div[data-baseweb="select"] > div {
+    min-height: 40px;
+    border-radius: 8px;
+    border-color: #dbe2ea;
+    background-color: #f6f7f8;
+    color: var(--ink);
+    font-weight: 750;
+}
+
+.stButton > button {
+    height: 44px;
+    border-radius: 8px;
+    border: 0;
+    background: #4f46e5;
+    color: #ffffff;
+    font-weight: 850;
+    box-shadow: 0 12px 24px rgba(79, 70, 229, 0.24);
+}
+
+.stButton > button:hover {
+    background: #4338ca;
+    color: #ffffff;
+}
+
+.result-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 4px;
+}
+
+.risk-value {
+    margin-top: 6px;
+    font-size: 3.75rem;
+    line-height: 0.96;
+    font-weight: 900;
+    letter-spacing: 0;
+}
+
+.risk-value span {
+    font-size: 1.5rem;
+    margin-left: 5px;
+}
+
+.risk-pill {
+    min-width: 128px;
+    padding: 12px 18px;
+    border-radius: 8px;
+    color: #ffffff;
+    font-size: 0.98rem;
+    font-weight: 850;
+    text-align: center;
+    box-shadow: 0 12px 28px rgba(24, 32, 51, 0.18);
+}
+
+.interpretation {
+    margin-top: 4px;
+    padding: 14px 18px;
+    border-left: 5px solid #4f46e5;
+    border-radius: 8px;
+    background: #fbfcfe;
+    border-top: 1px solid #e6eaf0;
+    border-right: 1px solid #e6eaf0;
+    border-bottom: 1px solid #e6eaf0;
+}
+
+.interpretation-title {
+    color: var(--ink);
+    font-weight: 850;
+    font-size: 1.05rem;
+    margin-bottom: 8px;
+}
+
+.interpretation p {
+    margin: 0 0 12px 0;
+    color: #344054;
+    line-height: 1.48;
+    font-weight: 620;
+}
+
+.model-line {
+    color: #667085;
+    font-size: 0.85rem;
+    font-weight: 750;
+}
+
+.note-strip {
+    padding: 11px 14px;
+    border-radius: 8px;
+    border: 1px solid #d8deea;
+    background: #f7f8fb;
+    color: #475569;
+    font-size: 0.92rem;
+    font-weight: 650;
+}
+
+.section-anchor {
+    height: 0;
+}
+
+.global-title {
+    color: #182033;
+    font-size: 1.78rem;
+    line-height: 1.05;
+    font-weight: 900;
+    letter-spacing: 0.03rem;
+    margin: -2px 0 8px 0;
+}
+
+div[data-testid="stImage"] img {
+    border-radius: 6px;
+    border: 1px solid #e6eaf0;
+    background: #ffffff;
+}
+
+div[data-testid="stVerticalBlockBorderWrapper"]:has(.input-panel-marker) {
+    min-height: 650px;
+    overflow: visible;
+}
+
+div[data-testid="stVerticalBlockBorderWrapper"]:has(.result-panel-marker) {
+    min-height: 650px;
+    overflow: visible;
+}
+
+div[data-testid="stVerticalBlockBorderWrapper"]:has(.result-panel-marker) > div {
+    min-height: 650px;
+}
+
+div[data-testid="stVerticalBlockBorderWrapper"]:has(.result-panel-marker) div[data-testid="stVerticalBlock"] {
+    min-height: 650px;
+    display: flex;
+    flex-direction: column;
+}
+
+div[data-testid="stVerticalBlockBorderWrapper"]:has(.result-panel-marker) div[data-testid="stElementContainer"]:has(.interpretation) {
+    margin-top: auto;
+}
+
+div[data-testid="stVerticalBlockBorderWrapper"]:has(.global-panel-marker) {
+    margin-top: 10px;
+}
+
+div[data-testid="stElementContainer"]:has(.global-panel-marker) {
+    margin-top: 0;
+}
+
+div[data-testid="stVerticalBlockBorderWrapper"]:has(.global-panel-marker) div[data-testid="stImage"] img {
+    max-height: 360px;
+    object-fit: contain;
+}
+
+footer {
+    margin-top: 28px;
+    color: #667085;
+    font-size: 0.86rem;
+    text-align: center;
+}
+
+@media (max-width: 900px) {
+    .topbar {
+        padding: 20px;
+    }
+    .brand-block h1 {
+        font-size: 2rem;
+    }
+    .risk-value {
+        font-size: 3.2rem;
+    }
+    div[data-testid="stVerticalBlockBorderWrapper"]:has(.input-panel-marker),
+    div[data-testid="stVerticalBlockBorderWrapper"]:has(.result-panel-marker),
+    div[data-testid="stVerticalBlockBorderWrapper"]:has(.global-panel-marker) {
+        min-height: auto;
+        overflow: visible;
+    }
+    div[data-testid="stVerticalBlockBorderWrapper"]:has(.global-panel-marker) div[data-testid="stImage"] img {
+        max-height: none;
+    }
+}

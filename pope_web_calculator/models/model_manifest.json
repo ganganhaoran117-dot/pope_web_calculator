@@ -1,0 +1,32 @@
+{
+  "target": "POPE",
+  "data_dir": "C:\\Users\\Administrator\\Desktop\\CSPPE\\real",
+  "train_file": "C:\\Users\\Administrator\\Desktop\\CSPPE\\real\\train.csv",
+  "external_file": "C:\\Users\\Administrator\\Desktop\\CSPPE\\real\\external.csv",
+  "temporal_file": "C:\\Users\\Administrator\\Desktop\\CSPPE\\real\\temporal.csv",
+  "selected_features": [
+    "aortic_root_diameter_echo_mm",
+    "left_atrial_diameter",
+    "second_aortic_cross_clamp",
+    "median_sternotomy",
+    "PAR",
+    "GFR",
+    "tyg_bmi",
+    "intraoperative_allogeneic_transfusion",
+    "aortic_surgery",
+    "valve_replacement"
+  ],
+  "best_model_name": "SVM",
+  "internal_composite_best_model_name": "SVM",
+  "final_model_selection_reason": "pre_specified_svm_for_reporting_and_shap",
+  "final_threshold": 0.28009576032917805,
+  "output_dir": "C:\\Users\\Administrator\\Desktop\\CSPPE\\outputs\\POPE_model_current_svm_shap",
+  "table_dir": "C:\\Users\\Administrator\\Desktop\\CSPPE\\outputs\\POPE_model_current_svm_shap\\tables",
+  "figure_dir": "C:\\Users\\Administrator\\Desktop\\CSPPE\\outputs\\POPE_model_current_svm_shap\\figures",
+  "model_dir": "C:\\Users\\Administrator\\Desktop\\CSPPE\\outputs\\POPE_model_current_svm_shap\\models",
+  "random_state": 42,
+  "cv_folds": 10,
+  "calibration_cv": 5,
+  "calibration_method": "sigmoid",
+  "validation_rule": "External and temporal datasets were not used for feature selection, tuning, model selection, or threshold selection."
+}

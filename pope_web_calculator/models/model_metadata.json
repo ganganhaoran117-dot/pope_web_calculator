@@ -1,0 +1,24 @@
+{
+  "model_source": "C:/Users/ganhaoran/Desktop/POPE_model_current_svm_shap/models/final_selected_calibrated_model_bundle.joblib",
+  "web_model_file": "models/best_model.pkl",
+  "target": "POPE",
+  "final_algorithm": "SVM",
+  "base_estimator": "SVC",
+  "svm_kernel": "rbf",
+  "svm_probability": false,
+  "probability_calibration": "single-variable LogisticRegression fitted on training model scores",
+  "final_threshold": 0.28009576032917805,
+  "selected_features": [
+    "aortic_root_diameter_echo_mm",
+    "left_atrial_diameter",
+    "second_aortic_cross_clamp",
+    "median_sternotomy",
+    "PAR",
+    "GFR",
+    "tyg_bmi",
+    "intraoperative_allogeneic_transfusion",
+    "aortic_surgery",
+    "valve_replacement"
+  ],
+  "validation_rule": "External and temporal datasets were not used for feature selection, tuning, model selection, or threshold selection."
+}
